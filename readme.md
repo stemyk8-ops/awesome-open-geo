@@ -61,7 +61,7 @@ Generating and validating the file, rather than hand-maintaining it.
 - [actor-llmstxt-generator](https://github.com/apify/actor-llmstxt-generator) - Crawls a site and emits `llms.txt` as an Apify Actor, which is the practical option when the source is a site you do not control.
 - [LLMTEXT-mcp](https://github.com/janwilmake/LLMTEXT-mcp) - Converts an `llms.txt` into an MCP server, letting agents query your documentation directly instead of scraping it.
 - [mcpdoc](https://github.com/langchain-ai/mcpdoc) - Serves `llms.txt` sources to IDEs and agents over MCP, with the fetch surface deliberately constrained to the domains you list.
-
+- [MoonLens SEO](https://seo.xylzy.top) ([GitHub](https://github.com/stemyk8-ops/sitepulse-agentic-seo)) - Free, open-source SEO & AI crawler readiness (GEO) auditor with 17 checks, 7-bot `robots.txt` matrix, and one-click `llms.txt` / `robots.txt` / JSON-LD generator.
 ## Framework and CMS Integrations
 
 Emit the right markup and machine-readable output from the stack you already run.
